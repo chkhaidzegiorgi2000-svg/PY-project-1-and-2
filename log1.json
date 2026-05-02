@@ -1,0 +1,58 @@
+[
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "year": 1925,
+    "id": 1
+  },
+  {
+    "title": "To Kill A Mockingbird",
+    "author": "Harper Lee",
+    "year": 1960,
+    "id": 2
+  },
+  { "title": "1984", "author": "George Orwell", "year": 1949, "id": 3 },
+  {
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "year": 1932,
+    "id": 4
+  },
+  {
+    "title": "The Catcher In The Rye",
+    "author": "J.D. Salinger",
+    "year": 1951,
+    "id": 5
+  },
+  {
+    "title": "Crime And Punishment",
+    "author": "Fyodor Dostoevsky",
+    "year": 1866,
+    "id": 6
+  },
+  {
+    "title": "The Lord Of The Rings",
+    "author": "J.R.R. Tolkien",
+    "year": 1954,
+    "id": 7
+  },
+  {
+    "title": "One Hundred Years Of Solitude",
+    "author": "Gabriel Garcia Marquez",
+    "year": 1967,
+    "id": 8
+  },
+  {
+    "title": "The Hitchhiker'S Guide To The Galaxy",
+    "author": "Douglas Adams",
+    "year": 1979,
+    "id": 9
+  },
+  { "title": "Dune", "author": "Frank Herbert", "year": 1965, "id": 10 },
+  {
+    "title": "Me Bebia Iliko Da Ilarioni",
+    "author": "Nodar Dumbadze",
+    "year": 1962,
+    "id": 12
+  }
+]
